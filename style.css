@@ -1,0 +1,55 @@
+:root{--ink:#1b2426;--soft:#5a686b;--line:#d5dcdd;--bg:#fff;--accent:#0f5c6e;--tint:#eaf1f2;
+--serif:"Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP",Georgia,serif;
+--sans:"Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif}
+:root:lang(en){--serif:Georgia,"Times New Roman","Yu Mincho","Hiragino Mincho ProN",serif;
+--sans:"Segoe UI","Helvetica Neue",Arial,"Hiragino Sans","Yu Gothic Medium",sans-serif}
+@media(prefers-color-scheme:dark){:root{--ink:#e3e9ea;--soft:#9badb0;--line:#33413f;--bg:#141a1b;--accent:#7cc4d4;--tint:#1f2a2c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.8 var(--sans);overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem}
+.top,.cols,footer{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+.top{display:flex;justify-content:space-between;gap:1.5rem;padding-top:3.5rem;padding-bottom:2.5rem}
+h1{font:600 2.5rem/1.25 var(--serif);margin:0 0 .75rem;letter-spacing:.04em}
+h1:lang(en){letter-spacing:0}
+h1 span{font-size:1.1rem;font-weight:400;color:var(--soft);margin-left:1rem;letter-spacing:.02em}
+.aff,.deg{margin:0}.deg{color:var(--soft);font-size:.9rem}
+.links{list-style:none;padding:0;margin:.9rem 0 0;display:flex;flex-wrap:wrap;gap:.2rem 1.5rem;font-size:.9rem}
+.lang{margin:.6rem 0 0}.lang a{display:inline-block;border:1px solid var(--accent);padding:.25rem .9rem;text-decoration:none;white-space:nowrap}
+.lang a:hover{background:var(--tint)}
+.cols{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:3.5rem;border-top:1px solid var(--line);padding-top:2.5rem}
+nav ul{list-style:none;margin:0;padding:0;position:sticky;top:2rem;font-size:.9rem}
+nav li{margin:0 0 .45rem;line-height:1.5}nav a{color:var(--soft);text-decoration:none}nav a:hover{color:var(--accent);text-decoration:underline}
+main{max-width:46rem}
+section{margin:0 0 4rem;scroll-margin-top:1.5rem}
+h2{font:600 1.5rem/1.4 var(--serif);margin:0 0 1.25rem}
+h3{font:600 1rem/1.5 var(--sans);margin:2.25rem 0 .75rem;color:var(--accent)}
+h2+h3{margin-top:0}
+section p{margin:0 0 1rem}
+.src{font-size:.875rem;color:var(--soft)}
+.note{font-size:.9rem;color:var(--soft);margin:0 0 2.5rem}
+.themes{margin:0 0 1.5rem;padding-left:1.6rem}.themes li{margin:.35rem 0;padding-left:.3rem}
+.facts{display:grid;grid-template-columns:6rem 1fr;gap:.3rem 1rem;margin:0;font-size:.95rem}
+.facts dt{color:var(--soft)}.facts dd{margin:0}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:4.5rem minmax(0,1fr);gap:0 1rem;padding:.55rem 0}
+.list.wide li{grid-template-columns:11.5rem minmax(0,1fr)}
+.when{color:var(--soft);font-size:.9rem;font-variant-numeric:tabular-nums;line-height:1.9}
+.same .when{visibility:hidden}
+.what>span{display:block}
+.t{line-height:1.65}.t a{color:inherit;text-decoration-color:var(--line)}.t a:hover{color:var(--accent);text-decoration-color:currentColor}
+.orig,.meta,.au,.role{font-size:.875rem;color:var(--soft);line-height:1.7}
+.isbn{margin-left:.9rem;white-space:nowrap}
+.chip{display:inline-block;background:var(--tint);color:var(--accent);font-size:.78rem;line-height:1.5;padding:.05rem .5rem;margin-left:.7rem;white-space:nowrap}
+summary{cursor:pointer;color:var(--accent);margin:.75rem 0;font-size:.95rem}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.85rem;padding-top:1.25rem;padding-bottom:3rem}
+@media(max-width:52rem){
+.top{padding-top:2rem;padding-bottom:1.75rem}h1{font-size:2rem}h1 span{display:block;margin:.2rem 0 0}
+.cols{display:block;padding-top:1.25rem}
+nav ul{position:static;display:flex;flex-wrap:wrap;gap:.1rem 1.1rem;margin-bottom:2.25rem}nav li{margin:0}nav a{display:inline-block;padding:.25rem 0}
+.list li,.list.wide li{grid-template-columns:1fr;padding:.65rem 0}.same .when{display:none}.when{line-height:1.6}
+section{margin-bottom:3rem}}
+@media print{nav,.lang,.skip{display:none}.cols{display:block}body{font-size:10pt}}
